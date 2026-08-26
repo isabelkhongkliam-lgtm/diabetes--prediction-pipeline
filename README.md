@@ -130,6 +130,5 @@ data are public.
 
 ## Abstract
 
-Added abstract section summarizing findings
 This study quantifies the impact of preprocessing leakage on diabetes prediction Accuracy. Using nested cross‑validation and SHAP analysis, the project shows that naive preprocessing inflates ROC‑AUC by ~0.08, while glucose, BMI, and genetic factors emerge as the most influential predictors.
 
